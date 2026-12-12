@@ -1,0 +1,43 @@
+name: AdminToolkit
+version: '1.0'
+main: me.server.admintoolkit.AdminToolkit
+api-version: '1.21.11'
+commands:
+  vanish:
+    description: Невидимость для обычных игроков
+  freeze:
+    description: Заморозить подозреваемого на месте
+    usage: "/freeze <ник>"
+  sc:
+    description: Сообщение только для стаффа
+    usage: "/sc <сообщение>"
+    aliases: [staffchat]
+  report:
+    description: Пожаловаться на игрока
+    usage: "/report <ник> <причина>"
+  tps:
+    description: Нагрузка сервера
+  ban:
+    usage: "/ban <ник> [время] <причина>"
+  unban:
+    usage: "/unban <ник>"
+  mute:
+    usage: "/mute <ник> [время] <причина>"
+  unmute:
+    usage: "/unmute <ник>"
+  warn:
+    usage: "/warn <ник> <причина>"
+  kick:
+    usage: "/kick <ник> <причина>"
+  history:
+    usage: "/history <ник>"
+  perms:
+    description: Меню выдачи прав
+    usage: "/perms <ник> [фильтр]"
+permissions:
+  admintoolkit.staff:
+    default: op
+  admintoolkit.punish:
+    default: op
+  admintoolkit.perms:
+    default: op

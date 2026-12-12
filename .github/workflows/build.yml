@@ -1,5 +1,3 @@
-Build
- · YML
 name: Build
 on: [push, workflow_dispatch]
 jobs:
@@ -16,4 +14,3 @@ jobs:
         with:
           name: AdminToolkit
           path: target/AdminToolkit-1.0.jar
- 
